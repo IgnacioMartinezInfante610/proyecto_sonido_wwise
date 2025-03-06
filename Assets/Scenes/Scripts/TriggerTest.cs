@@ -7,4 +7,4 @@ public class TriggerTest : MonoBehaviour
         Debug.Log("Trigger activado por: " + other.gameObject.name);
     }
 }
-//prueba
+//prue
