@@ -1,0 +1,12 @@
+Event	ID	Name			Wwise Object Path	Notes
+	775390300	Viento			\Default Work Unit\Viento	
+	2514520739	Play_In			\Default Work Unit\Play_In	
+	2892716830	Play_Out			\Default Work Unit\Play_Out	
+	3026462669	pasos			\Default Work Unit\pasos	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	346927804	Play_In	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\20\{20F32774-DC5A-1D09-86D8-88717F41F895}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Play_In		318048
+	374236883	soundsteps-248147	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\84\{84265D6B-79EE-8ED6-62F5-9B4CD2EDDEF8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\soundsteps-248147		1332516
+	476312787	viento-119996	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\79\{790453E6-336D-87F0-7F4B-3A7CAC2770FE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\viento-119996		22464144
+	770612655	Play_Out	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\52\{52DAE854-7641-327B-7F56-8765C58620F4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Play_Out		992812
+

@@ -1,0 +1,36 @@
+{
+ "ProjectInfo": {
+  "Project": {
+   "Name": "proyecto_sonido_wwise_WwiseProject",
+   "GUID": "{BCD95441-6E20-46AE-98E6-1EE6EB30AE59}",
+   "Generator": "2024.1.2.8726"
+  },
+  "CacheRoot": "../../../../proyecto_sonido_wwise_WwiseProject/.cache",
+  "Platforms": [
+   {
+    "Name": "Mac",
+    "GUID": "{97CCF96A-A73F-40D4-A5D3-0F72BDD3F8FA}",
+    "BasePlatform": "Mac",
+    "BasePlatformGUID": "{9C6217D5-DD11-4795-87C1-6CE02853C540}",
+    "Path": "../../../../proyecto_sonido_wwise_WwiseProject/GeneratedSoundBanks/Mac"
+   },
+   {
+    "Name": "Windows",
+    "GUID": "{14E50E8F-FD8F-485D-8F83-E0E30B816C06}",
+    "BasePlatform": "Windows",
+    "BasePlatformGUID": "{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}",
+    "Path": "../../../../proyecto_sonido_wwise_WwiseProject/GeneratedSoundBanks/Windows"
+   }
+  ],
+  "Languages": [
+   {
+    "Name": "English(US)",
+    "Id": "684519430",
+    "GUID": "{C5BFEC26-0E42-4C0A-94EB-AC4A175E5C63}",
+    "Default": "true",
+    "UseAsStandIn": "true"
+   }
+  ],
+  "FileHash": "{C4CEAA2C-4E7E-ED82-B92F-CE3B5176A1A1}"
+ }
+}

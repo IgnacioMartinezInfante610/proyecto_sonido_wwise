@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{24783F01-3F21-470C-8136-F4DE6772564E}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{24783F01-3F21-470C-8136-F4DE6772564E}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Viento" ID="{B94D97EA-40CC-49D5-9CA6-5B1C18EE74B9}">
+					<ChildrenList>
+						<Action Name="" ID="{CF3E4B4D-C256-4735-A8BF-1963D54231B7}" ShortID="999854188">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="viento-119996" ID="{4AD2FEC0-0494-49F3-B879-ABDA2ABB0420}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pasos" ID="{74F6C313-66B1-4D04-846A-4FD34684F154}">
+					<ChildrenList>
+						<Action Name="" ID="{5AC217C5-145C-4B60-8FC5-5AE468C5130D}" ShortID="240298990">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="soundsteps-248147" ID="{18A016E4-B7BB-4FB9-B916-0B2D4FD9A7A4}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_In" ID="{9AE78A20-11AE-46D2-A697-1E3AEC5CF118}">
+					<ChildrenList>
+						<Action Name="" ID="{CE5D222A-642F-49F3-8F0D-024346C3824C}" ShortID="1011566437">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_In" ID="{0C54EE5F-550C-4C9B-AE03-DB67C636AF6C}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{AA442A75-C441-4974-A4DF-3F56C64FE7E9}" ShortID="410375179">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="13"/>
+								<Property Name="Pitch" Type="int32" Value="-1200"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="viento-119996" ID="{4AD2FEC0-0494-49F3-B879-ABDA2ABB0420}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Out" ID="{8D36C606-041A-4994-8E43-D86143D845B8}">
+					<ChildrenList>
+						<Action Name="" ID="{E714C5D0-87AE-4527-83CF-06BE4B1FC41A}" ShortID="143240648">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Play_Out" ID="{282FF00B-21B7-4399-B5DE-5EC037782445}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{BD572A46-209B-4C39-BBA2-D77B19625152}" ShortID="52905921">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="13"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="viento-119996" ID="{4AD2FEC0-0494-49F3-B879-ABDA2ABB0420}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_grillo_2_77617" ID="{E5EBD8C8-E755-4D9F-814A-4361F96EAD4B}">
+					<ChildrenList>
+						<Action Name="" ID="{C886170C-C5B4-4A7D-831B-6402E1538A64}" ShortID="883728226">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="grillo-2-77617" ID="{D9B14690-7201-4F86-B25F-FE5CAC6F1110}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

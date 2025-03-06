@@ -1,0 +1,282 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9d9dbb8c0a68354e87c0365342b9111, type: 3}
+  m_Name: AkWwiseProjectData
+  m_EditorClassIdentifier: 
+  AcousticTextureWwu:
+  - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Virtual Acoustics
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 8f728034436a7f489999900bb4cce25f
+    ParentPath: Virtual Acoustics\Default Work Unit
+    guid: 8f728034436a7f489999900bb4cce25f
+    GuidInternal: 
+    m_lastTime: -8584604799287163901
+    List: []
+  AuxBusWwu:
+  - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Master-Mixer Hierarchy
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: fae111f53b19e941b09da053dec7dc6e
+    ParentPath: Master-Mixer Hierarchy\Default Work Unit
+    guid: fae111f53b19e941b09da053dec7dc6e
+    GuidInternal: 
+    m_lastTime: -8584603141689791663
+    List:
+    - name: Ambisonic
+      guid: 9567ce9cdffa834fac93920715786168
+      id: 1034652824
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fae111f53b19e941b09da053dec7dc6e
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Ambisonic
+        ObjectType: 2
+        guid: 9567ce9cdffa834fac93920715786168
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Ambisonic
+    - name: Master Audio Bus
+      guid: d8a41415a61d2a41a17e75ca0c2149f3
+      id: 3803692087
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fae111f53b19e941b09da053dec7dc6e
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus
+    - name: reverb
+      guid: fdb9eec40a45e04eb51989db2a340698
+      id: 348963605
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fae111f53b19e941b09da053dec7dc6e
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Ambisonic
+        ObjectType: 2
+        guid: 9567ce9cdffa834fac93920715786168
+      - ElementName: reverb
+        ObjectType: 1
+        guid: fdb9eec40a45e04eb51989db2a340698
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Ambisonic\reverb
+  BankWwu:
+  - PhysicalPath: SoundBanks\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: SoundBanks
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: eab8840ed5c05f49ae776488fc8648d9
+    ParentPath: SoundBanks\Default Work Unit
+    guid: eab8840ed5c05f49ae776488fc8648d9
+    GuidInternal: 
+    m_lastTime: -8584603367617616184
+    List:
+    - name: MainSoundbank
+      guid: 59fbde0644394a43b52e966c7d588fee
+      id: 534561221
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: eab8840ed5c05f49ae776488fc8648d9
+      - ElementName: MainSoundbank
+        ObjectType: 7
+        guid: 59fbde0644394a43b52e966c7d588fee
+      Path: SoundBanks\Default Work Unit\MainSoundbank
+  EventWwu:
+  - PhysicalPath: Events\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Events
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 013f7824213f0c478136f4de6772564e
+    ParentPath: Events\Default Work Unit
+    guid: 013f7824213f0c478136f4de6772564e
+    GuidInternal: 
+    m_lastTime: -8584603367617766929
+    List:
+    - name: pasos
+      guid: 13c3f674b166044d846a4fd34684f154
+      id: 3026462669
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 013f7824213f0c478136f4de6772564e
+      - ElementName: pasos
+        ObjectType: 3
+        guid: 13c3f674b166044d846a4fd34684f154
+      Path: Events\Default Work Unit\pasos
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Play_grillo_2_77617
+      guid: c8d8ebe555e79f4d814a4361f96ead4b
+      id: 4058222303
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 013f7824213f0c478136f4de6772564e
+      - ElementName: Play_grillo_2_77617
+        ObjectType: 3
+        guid: c8d8ebe555e79f4d814a4361f96ead4b
+      Path: Events\Default Work Unit\Play_grillo_2_77617
+      maxAttenuation: 20
+      maxDuration: 0
+      minDuration: 0
+    - name: Play_In
+      guid: 208ae79aae11d246a6971e3aec5cf118
+      id: 2514520739
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 013f7824213f0c478136f4de6772564e
+      - ElementName: Play_In
+        ObjectType: 3
+        guid: 208ae79aae11d246a6971e3aec5cf118
+      Path: Events\Default Work Unit\Play_In
+      maxAttenuation: 0
+      maxDuration: 3.604898
+      minDuration: 3.604898
+    - name: Play_Out
+      guid: 06c6368d1a0494498e43d86143d845b8
+      id: 2892716830
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 013f7824213f0c478136f4de6772564e
+      - ElementName: Play_Out
+        ObjectType: 3
+        guid: 06c6368d1a0494498e43d86143d845b8
+      Path: Events\Default Work Unit\Play_Out
+      maxAttenuation: 0
+      maxDuration: 10.340778
+      minDuration: 10.340778
+    - name: Viento
+      guid: ea974db9cc40d5499ca65b1c18ee74b9
+      id: 775390300
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 013f7824213f0c478136f4de6772564e
+      - ElementName: Viento
+        ObjectType: 3
+        guid: ea974db9cc40d5499ca65b1c18ee74b9
+      Path: Events\Default Work Unit\Viento
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+  RtpcWwu:
+  - PhysicalPath: Game Parameters\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Game Parameters
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 72da18b8ff4609439b16fdb6411c7be0
+    ParentPath: Game Parameters\Default Work Unit
+    guid: 72da18b8ff4609439b16fdb6411c7be0
+    GuidInternal: 
+    m_lastTime: -8584604799287799255
+    List: []
+  StateWwu:
+  - PhysicalPath: States\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: States
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: e3ad93fb14998b418ff1b767b08872ea
+    ParentPath: States\Default Work Unit
+    guid: e3ad93fb14998b418ff1b767b08872ea
+    GuidInternal: 
+    m_lastTime: -8584604799288253559
+    List: []
+  SwitchWwu:
+  - PhysicalPath: Switches\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Switches
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 0e228b9e69f8784ca3549a77c05626bc
+    ParentPath: Switches\Default Work Unit
+    guid: 0e228b9e69f8784ca3549a77c05626bc
+    GuidInternal: 
+    m_lastTime: -8584604799287719184
+    List: []
+  TriggerWwu:
+  - PhysicalPath: Triggers\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Triggers
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 3b8db31a99d9b247927aaac3abfee4f8
+    ParentPath: Triggers\Default Work Unit
+    guid: 3b8db31a99d9b247927aaac3abfee4f8
+    GuidInternal: 
+    m_lastTime: -8584604799287649117
+    List: []
+  ExpandedFileSystemItemIds: 
+  ExpandedWaapiItemIds: 010000000200000003000000040000000500000006000000090000000a0000001c000000
+  AutoSyncSelection: 0
+  autoPopulateEnabled: 1
+  currentDataSource: 0
+  CurrentPluginConfig: 

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{0E84B8EA-C0D5-495F-AE77-6488FC8648D9}" SchemaVersion="123">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{0E84B8EA-C0D5-495F-AE77-6488FC8648D9}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="MainSoundbank" ID="{06DEFB59-3944-434A-B52E-966C7D588FEE}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_In" ID="{9AE78A20-11AE-46D2-A697-1E3AEC5CF118}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Default Work Unit" ID="{24783F01-3F21-470C-8136-F4DE6772564E}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Default Work Unit" ID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Out" ID="{8D36C606-041A-4994-8E43-D86143D845B8}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Viento" ID="{B94D97EA-40CC-49D5-9CA6-5B1C18EE74B9}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="grillo-2-77617" ID="{D9B14690-7201-4F86-B25F-FE5CAC6F1110}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

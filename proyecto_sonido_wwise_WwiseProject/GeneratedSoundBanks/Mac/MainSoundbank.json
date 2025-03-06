@@ -1,0 +1,109 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "534561221",
+    "Type": "User",
+    "GUID": "{06DEFB59-3944-434A-B52E-966C7D588FEE}",
+    "Language": "SFX",
+    "Hash": "{C5501A8F-13E2-9623-218C-373A0D926880}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\MainSoundbank",
+    "ShortName": "MainSoundbank",
+    "Path": "MainSoundbank.bnk",
+    "Media": [
+     {
+      "Id": "346927804",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "3_tone_chime-99718.wav",
+      "CachePath": "20/{20F32774-DC5A-1D09-86D8-88717F41F895}.wem"
+     },
+     {
+      "Id": "374236883",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "soundsteps-248147.wav",
+      "CachePath": "84/{84265D6B-79EE-8ED6-62F5-9B4CD2EDDEF8}.wem"
+     },
+     {
+      "Id": "476312787",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "viento-119996.wav",
+      "CachePath": "79/{790453E6-336D-87F0-7F4B-3A7CAC2770FE}.wem"
+     },
+     {
+      "Id": "770612655",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "sonorous-bong-37720.wav",
+      "CachePath": "52/{52DAE854-7641-327B-7F56-8765C58620F4}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3026462669",
+      "Name": "pasos",
+      "ObjectPath": "\\Events\\Default Work Unit\\pasos",
+      "GUID": "{74F6C313-66B1-4D04-846A-4FD34684F154}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "374236883"
+       }
+      ]
+     },
+     {
+      "Id": "2514520739",
+      "Name": "Play_In",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_In",
+      "GUID": "{9AE78A20-11AE-46D2-A697-1E3AEC5CF118}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.604898",
+      "DurationMax": "3.604898",
+      "MediaRefs": [
+       {
+        "Id": "346927804"
+       }
+      ]
+     },
+     {
+      "Id": "2892716830",
+      "Name": "Play_Out",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Out",
+      "GUID": "{8D36C606-041A-4994-8E43-D86143D845B8}",
+      "DurationType": "OneShot",
+      "DurationMin": "10.340778",
+      "DurationMax": "10.340778",
+      "MediaRefs": [
+       {
+        "Id": "770612655"
+       }
+      ]
+     },
+     {
+      "Id": "775390300",
+      "Name": "Viento",
+      "ObjectPath": "\\Events\\Default Work Unit\\Viento",
+      "GUID": "{B94D97EA-40CC-49D5-9CA6-5B1C18EE74B9}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "476312787"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{E3A39B7B-7686-CDF1-3FC2-D56D8CFC6E65}"
+ }
+}
