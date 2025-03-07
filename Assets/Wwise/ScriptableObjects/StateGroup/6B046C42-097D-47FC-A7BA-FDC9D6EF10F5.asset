@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e6f8e566ac5cc46b95837bbff6f199, type: 3}
+  m_Name: 6B046C42-097D-47FC-A7BA-FDC9D6EF10F5
+  m_EditorClassIdentifier: 
+  objectName: New_State_Group
+  id: 2012657067
+  guid: 6B046C42-097D-47FC-A7BA-FDC9D6EF10F5

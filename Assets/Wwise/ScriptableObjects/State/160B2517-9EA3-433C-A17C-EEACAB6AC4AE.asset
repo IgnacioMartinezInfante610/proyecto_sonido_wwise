@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97b87801e0ca784428297735284ff43c, type: 3}
+  m_Name: 160B2517-9EA3-433C-A17C-EEACAB6AC4AE
+  m_EditorClassIdentifier: 
+  objectName: violines
+  id: 1093553330
+  guid: 160B2517-9EA3-433C-A17C-EEACAB6AC4AE
+  WwiseStateGroupReference: {fileID: 11400000, guid: 09f272c5aaaaee8488fbf2808348e7b6, type: 2}

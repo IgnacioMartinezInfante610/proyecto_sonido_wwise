@@ -20,7 +20,7 @@
 									<ChildrenList>
 										<MusicTransition Name="Transition" ID="{0F086DF6-97F8-4995-B258-1F2FD14762C7}">
 											<PropertyList>
-												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="3"/>
 												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
 											</PropertyList>
 											<TransitionInfo>
@@ -35,6 +35,13 @@
 					</ReferenceList>
 					<ChildrenList>
 						<MusicPlaylistContainer Name="song piano" ID="{9BC3910F-7CFA-42A8-B8AB-065AD3CAC990}" ShortID="464202373">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-10</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
@@ -167,6 +174,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="song violines" ID="{F6F1B344-2DA6-404F-8678-F0EA524C7212}" ShortID="1009436566">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
