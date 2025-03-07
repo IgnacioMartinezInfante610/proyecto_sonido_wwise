@@ -1,3 +1,11 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	2012657067	New_State_Group			\Default Work Unit\New_State_Group	
+
+State	ID	Name	State Group			Notes
+	126611711	pianos	New_State_Group			
+	748895195	None	New_State_Group			
+	1093553330	violines	New_State_Group			
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	1034652824	Ambisonic			\Default Work Unit\Master Audio Bus\Ambisonic	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	

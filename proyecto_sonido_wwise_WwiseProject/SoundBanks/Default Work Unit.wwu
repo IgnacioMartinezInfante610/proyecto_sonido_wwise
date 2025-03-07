@@ -10,6 +10,7 @@
 						<ObjectRef Name="Default Work Unit" ID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Out" ID="{8D36C606-041A-4994-8E43-D86143D845B8}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Viento" ID="{B94D97EA-40CC-49D5-9CA6-5B1C18EE74B9}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Music" ID="{C748EE05-F19D-4C5A-B39D-2300D3196F99}" WorkUnitID="{24783F01-3F21-470C-8136-F4DE6772564E}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="grillo-2-77617" ID="{D9B14690-7201-4F86-B25F-FE5CAC6F1110}" WorkUnitID="{B734EE43-FF7D-4987-B4F6-23583AE868A8}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>

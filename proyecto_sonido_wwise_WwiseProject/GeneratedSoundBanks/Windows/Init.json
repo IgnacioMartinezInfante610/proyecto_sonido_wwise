@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{9D04F080-F1F6-F67F-8B8A-557F998AEC61}",
+    "Hash": "{77081CBF-3366-96DC-8F5F-2284D599F656}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -89,9 +89,46 @@
        ]
       }
      }
+    ],
+    "StateGroups": [
+     {
+      "Id": "2012657067",
+      "Name": "New_State_Group",
+      "ObjectPath": "\\States\\Default Work Unit\\New_State_Group",
+      "GUID": "{6B046C42-097D-47FC-A7BA-FDC9D6EF10F5}",
+      "States": [
+       {
+        "Id": "126611711",
+        "Name": "pianos",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\pianos",
+        "GUID": "{5F9D07C5-430C-4A0C-A8EF-28D26867966A}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\None",
+        "GUID": "{E53F4B9D-49D7-45E1-8290-1137DA60CF9A}"
+       },
+       {
+        "Id": "1093553330",
+        "Name": "violines",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\violines",
+        "GUID": "{160B2517-9EA3-433C-A17C-EEACAB6AC4AE}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "2250165792",
+      "Name": "New_Switch_Group",
+      "ObjectPath": "\\Switches\\Default Work Unit\\New_Switch_Group",
+      "GUID": "{F257AAEE-0676-47B5-B7FB-234A04D577CC}",
+      "Switches": []
+     }
     ]
    }
   ],
-  "FileHash": "{A3E46106-9E50-2B29-3D78-D21150D050D3}"
+  "FileHash": "{6D498F9A-0FF8-8BEE-5383-7F0C672C6D00}"
  }
 }

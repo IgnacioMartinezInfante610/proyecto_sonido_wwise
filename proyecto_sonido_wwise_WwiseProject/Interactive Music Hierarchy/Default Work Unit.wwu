@@ -1,6 +1,434 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}" SchemaVersion="123">
 	<InteractiveMusic>
-		<WorkUnit Name="Default Work Unit" ID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}" PersistMode="Standalone">
+			<ChildrenList>
+				<MusicSwitchContainer Name="music" ID="{6F41E48D-61E3-4696-A7F7-1505C9CB1B0B}" ShortID="1048819302">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{15AA3B78-7C4B-4A81-82E1-05E6669F19B4}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{0F086DF6-97F8-4995-B258-1F2FD14762C7}">
+											<PropertyList>
+												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo>
+												<TransitionObjectRef Name="transition-ghost-brvhrtz-226542" ID="{C4F05BC3-5451-405F-9F0B-7C6CDCCA5CD6}" WorkUnitID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}"/>
+											</TransitionInfo>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicPlaylistContainer Name="song piano" ID="{9BC3910F-7CFA-42A8-B8AB-065AD3CAC990}" ShortID="464202373">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{3531EA05-4328-415B-B8DF-759F2AEFAFA1}" ShortID="1002350953">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{27C83785-A4E1-43D1-B64B-0AA5FDD28B79}" ShortID="531267854">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="noncopyright-music-pianos-295174" ID="{05AF4EFC-F907-464D-BCC3-A1594BAD41A6}" WorkUnitID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{365B56AA-2170-4C41-83A3-9D7703D95980}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{B8882630-F132-4E62-AE4E-0485B7CB323D}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="noncopyright-music-pianos-295174" ID="{05AF4EFC-F907-464D-BCC3-A1594BAD41A6}" ShortID="1025991453">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="92003.2653061224"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="noncopyright-music-pianos-295174" ID="{86EDD58B-1962-41CC-9188-5F26417E4FED}" ShortID="962706252">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{F979B922-0B6F-47E2-9328-484693FE4385}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="noncopyright-music-pianos-295174" ID="{6101E4AB-4E9F-40CA-9EF3-F46B62C21AB8}">
+													<Language>SFX</Language>
+													<AudioFile>noncopyright-music-pianos-295174.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="834034653"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{FAF489EB-B55F-44A8-9FFB-8538B6A7FCE3}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="noncopyright-music-pianos-295174" ID="{7D9CCBFF-7C53-43BF-A715-677FF0C9E58E}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="92003.2653061224"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="noncopyright-music-pianos-295174" ID="{6101E4AB-4E9F-40CA-9EF3-F46B62C21AB8}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{7CBB52DA-3A6F-46B8-B9D7-6F08CC55690F}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{EE0797E4-85B2-49D5-98AA-87D2DD4798C8}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="92003.2653061224"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="song violines" ID="{F6F1B344-2DA6-404F-8678-F0EA524C7212}" ShortID="1009436566">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{AE272DFA-C24F-494A-ACFC-0CFF3D823AE6}" ShortID="991471616">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{B6BA186E-4D54-4897-BCD6-A7B2BC110167}" ShortID="173957240">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="violin-music-64019" ID="{B8FDDE13-75BD-4310-896C-F36A86503111}" WorkUnitID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{CCB36A19-6384-43E3-BE2E-EECF7C1B69E8}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{8DFA38A9-F072-4DE4-AE65-91BCA73E68AC}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="violin-music-64019" ID="{B8FDDE13-75BD-4310-896C-F36A86503111}" ShortID="836491360">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="39114.5615274583"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="violin-music-64019" ID="{CA01A88C-A7CC-483A-9CF1-EF0A9617A2F4}" ShortID="774799599">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{7E512FFB-8A68-4AB5-BAFA-9DC26EFBC119}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="violin-music-64019" ID="{96438829-BDB8-4D5A-8532-6EBCA4A58906}">
+													<Language>SFX</Language>
+													<AudioFile>violin-music-64019.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="568693084"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{F2D05D89-381B-45E5-B642-A7C87F700E27}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="violin-music-64019" ID="{35980DBC-01B0-4054-8F9F-923728338177}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="28464"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="violin-music-64019" ID="{96438829-BDB8-4D5A-8532-6EBCA4A58906}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{156857E7-146F-449A-B2A8-B6626DBA31AB}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{BA1677D9-8E1E-48CD-B829-EB28AF2F619F}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="28426.4980227906"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="New_State_Group" ID="{6B046C42-097D-47FC-A7BA-FDC9D6EF10F5}" WorkUnitID="{FB93ADE3-9914-418B-8FF1-B767B08872EA}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{A7AC028D-0E71-42F9-AC5D-C62498F6E856}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="song piano" ID="{9BC3910F-7CFA-42A8-B8AB-065AD3CAC990}" WorkUnitID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="pianos" ID="{5F9D07C5-430C-4A0C-A8EF-28D26867966A}" WorkUnitID="{FB93ADE3-9914-418B-8FF1-B767B08872EA}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{F4CCE0E0-4381-4A5E-AA46-01C7F955F030}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="song violines" ID="{F6F1B344-2DA6-404F-8678-F0EA524C7212}" WorkUnitID="{8DF706FA-870C-4455-91FD-4E4EADAD6D66}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="violines" ID="{160B2517-9EA3-433C-A17C-EEACAB6AC4AE}" WorkUnitID="{FB93ADE3-9914-418B-8FF1-B767B08872EA}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSwitchContainer>
+				<MusicSegment Name="transition-ghost-brvhrtz-226542" ID="{C4F05BC3-5451-405F-9F0B-7C6CDCCA5CD6}" ShortID="678686131">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FFF07173-4311-4CBB-A12A-2EC814AC694A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicTrack Name="transition-ghost-brvhrtz-226542" ID="{B45ACBB1-D715-40F9-8330-B30D49C5C5FB}" ShortID="195038255">
+							<ReferenceList>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F511E1FA-193B-41E9-B09D-A053DEC7DC6E}"/>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{971F17F9-B177-43BD-B7F0-7E3151118D7B}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="transition-ghost-brvhrtz-226542" ID="{5D7BD52C-53A0-4741-814E-7F4FF2C96552}">
+									<Language>SFX</Language>
+									<AudioFile>transition-ghost-brvhrtz-226542.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="840747709"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Sequences">
+									<Reference>
+										<Local>
+											<MusicTrackSequence Name="" ID="{B6C801A4-C32C-4305-A28C-BFE771D2AC17}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<Reference>
+															<Local>
+																<MusicClip Name="transition-ghost-brvhrtz-226542" ID="{52D7B44C-33C8-4891-B0D6-8A9AF480A0EA}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="1332.24489795918"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="transition-ghost-brvhrtz-226542" ID="{5D7BD52C-53A0-4741-814E-7F4FF2C96552}"/>
+																</MusicClip>
+															</Local>
+														</Reference>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicTrack>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Cues">
+							<Reference>
+								<Local>
+									<MusicCue Name="Entry Cue" ID="{C5E07FEC-2578-4CC8-8736-AE76E4D76B19}"/>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MusicCue Name="Exit Cue" ID="{CA3BD9A6-2DA4-4346-92C8-92FCCB870B87}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="1300.41465923239"/>
+										</PropertyList>
+									</MusicCue>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSegment>
+			</ChildrenList>
+		</WorkUnit>
 	</InteractiveMusic>
 </WwiseDocument>

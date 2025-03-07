@@ -103,7 +103,7 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: eab8840ed5c05f49ae776488fc8648d9
     GuidInternal: 
-    m_lastTime: -8584603052344112390
+    m_lastTime: -8584602913579266466
     List:
     - name: MainSoundbank
       guid: 59fbde0644394a43b52e966c7d588fee
@@ -131,7 +131,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 013f7824213f0c478136f4de6772564e
     GuidInternal: 
-    m_lastTime: -8584603052352131317
+    m_lastTime: -8584602913579346499
     List:
     - name: pasos
       guid: 13c3f674b166044d846a4fd34684f154
@@ -184,6 +184,23 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 3.604898
       minDuration: 3.604898
+    - name: Play_Music
+      guid: 05ee48c79df15a4cb39d2300d3196f99
+      id: 2932040671
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 013f7824213f0c478136f4de6772564e
+      - ElementName: Play_Music
+        ObjectType: 3
+        guid: 05ee48c79df15a4cb39d2300d3196f99
+      Path: Events\Default Work Unit\Play_Music
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
     - name: Play_Out
       guid: 06c6368d1a0494498e43d86143d845b8
       id: 2892716830
@@ -244,8 +261,74 @@ MonoBehaviour:
     ParentPath: States\Default Work Unit
     guid: e3ad93fb14998b418ff1b767b08872ea
     GuidInternal: 
-    m_lastTime: -8584603052344081907
-    List: []
+    m_lastTime: -8584602913579417865
+    List:
+    - name: New_State_Group
+      guid: 426c046b7d09fc47a7bafdc9d6ef10f5
+      id: 2012657067
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: e3ad93fb14998b418ff1b767b08872ea
+      - ElementName: New_State_Group
+        ObjectType: 9
+        guid: 426c046b7d09fc47a7bafdc9d6ef10f5
+      Path: States\Default Work Unit\New_State_Group
+      values:
+      - name: None
+        guid: 9d4b3fe5d749e14582901137da60cf9a
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: e3ad93fb14998b418ff1b767b08872ea
+        - ElementName: New_State_Group
+          ObjectType: 9
+          guid: 426c046b7d09fc47a7bafdc9d6ef10f5
+        - ElementName: None
+          ObjectType: 8
+          guid: 9d4b3fe5d749e14582901137da60cf9a
+      - name: pianos
+        guid: c5079d5f0c430c4aa8ef28d26867966a
+        id: 126611711
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: e3ad93fb14998b418ff1b767b08872ea
+        - ElementName: New_State_Group
+          ObjectType: 9
+          guid: 426c046b7d09fc47a7bafdc9d6ef10f5
+        - ElementName: pianos
+          ObjectType: 8
+          guid: c5079d5f0c430c4aa8ef28d26867966a
+      - name: violines
+        guid: 17250b16a39e3c43a17ceeacab6ac4ae
+        id: 1093553330
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: e3ad93fb14998b418ff1b767b08872ea
+        - ElementName: New_State_Group
+          ObjectType: 9
+          guid: 426c046b7d09fc47a7bafdc9d6ef10f5
+        - ElementName: violines
+          ObjectType: 8
+          guid: 17250b16a39e3c43a17ceeacab6ac4ae
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
   SwitchWwu:
   - PhysicalPath: Switches\Default Work Unit.wwu
     PathAndIcons:
@@ -258,7 +341,7 @@ MonoBehaviour:
     ParentPath: Switches\Default Work Unit
     guid: 0e228b9e69f8784ca3549a77c05626bc
     GuidInternal: 
-    m_lastTime: -8584603052344061908
+    m_lastTime: -8584602913579658090
     List: []
   TriggerWwu:
   - PhysicalPath: Triggers\Default Work Unit.wwu

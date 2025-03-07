@@ -16,9 +16,39 @@ namespace AK
         static const AkUniqueID PASOS = 3026462669U;
         static const AkUniqueID PLAY_GRILLO_2_77617 = 4058222303U;
         static const AkUniqueID PLAY_IN = 2514520739U;
+        static const AkUniqueID PLAY_MUSIC = 2932040671U;
         static const AkUniqueID PLAY_OUT = 2892716830U;
         static const AkUniqueID VIENTO = 775390300U;
     } // namespace EVENTS
+
+    namespace STATES
+    {
+        namespace NEW_STATE_GROUP
+        {
+            static const AkUniqueID GROUP = 2012657067U;
+
+            namespace STATE
+            {
+                static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID PIANOS = 126611711U;
+                static const AkUniqueID VIOLINES = 1093553330U;
+            } // namespace STATE
+        } // namespace NEW_STATE_GROUP
+
+    } // namespace STATES
+
+    namespace SWITCHES
+    {
+        namespace NEW_SWITCH_GROUP
+        {
+            static const AkUniqueID GROUP = 2250165792U;
+
+            namespace SWITCH
+            {
+            } // namespace SWITCH
+        } // namespace NEW_SWITCH_GROUP
+
+    } // namespace SWITCHES
 
     namespace BANKS
     {

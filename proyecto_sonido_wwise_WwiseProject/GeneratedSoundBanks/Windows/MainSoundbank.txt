@@ -2,13 +2,25 @@ Event	ID	Name			Wwise Object Path	Notes
 	775390300	Viento			\Default Work Unit\Viento	
 	2514520739	Play_In			\Default Work Unit\Play_In	
 	2892716830	Play_Out			\Default Work Unit\Play_Out	
+	2932040671	Play_Music			\Default Work Unit\Play_Music	
 	3026462669	pasos			\Default Work Unit\pasos	
 	4058222303	Play_grillo_2_77617			\Default Work Unit\Play_grillo_2_77617	
+
+State Group	ID	Name			Wwise Object Path	Notes
+	2012657067	New_State_Group			\Default Work Unit\New_State_Group	
+
+State	ID	Name	State Group			Notes
+	126611711	pianos	New_State_Group			
+	748895195	None	New_State_Group			
+	1093553330	violines	New_State_Group			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	346927804	Play_In	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\20\{20F32774-DC5A-1D09-86D8-88717F41F895}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Play_In		318048
 	374236883	soundsteps-248147	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\84\{84265D6B-79EE-8ED6-62F5-9B4CD2EDDEF8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\soundsteps-248147		1332516
 	476312787	viento-119996	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\79\{790453E6-336D-87F0-7F4B-3A7CAC2770FE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\viento-119996		22464144
+	568693084	violin-music-64019	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\16\{16A73A3A-D2E0-7D6A-B339-CF19660F8502}.wem		\Interactive Music Hierarchy\Default Work Unit\music\song violines\violin-music-64019\violin-music-64019		2732640
 	770612655	Play_Out	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\52\{52DAE854-7641-327B-7F56-8765C58620F4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Play_Out		992812
+	834034653	noncopyright-music-pianos-295174	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\3E\{3E16384D-DD05-4AC2-66E2-5B86C0727800}.wem		\Interactive Music Hierarchy\Default Work Unit\music\song piano\noncopyright-music-pianos-295174\noncopyright-music-pianos-295174		16229472
+	840747709	transition-ghost-brvhrtz-226542	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\24\{24A4A7EB-F8F1-44C6-C68B-F560B52C84A3}.wem		\Interactive Music Hierarchy\Default Work Unit\transition-ghost-brvhrtz-226542\transition-ghost-brvhrtz-226542		235104
 	946380356	grillo-2-77617	C:\Unity 2D\proyecto_sonido_wwise\proyecto_sonido_wwise_WwiseProject\.cache\9B\{9B880F01-1B90-A913-D7DA-CCEA9D70B6B1}.wem		\Actor-Mixer Hierarchy\Default Work Unit\grillo-2-77617		3020688
 

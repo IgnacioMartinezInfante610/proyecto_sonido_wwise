@@ -10,11 +10,31 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{89C218AE-9E0B-8562-B379-0ABAC724E516}",
+    "Hash": "{293951FF-FF69-2487-EC05-6111B6E00D4A}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
+     "Custom": [
+      {
+       "Id": "182040501",
+       "Name": "Resonance Audio Renderer (Custom)",
+       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Ambisonic\\[Effect Slot [0]: (Resonance Audio Renderer)]\\Resonance Audio Renderer (Custom)",
+       "GUID": "{486E7BF4-8CA8-4005-BA1E-26A2908E83D9}",
+       "LibName": "Resonance Audio Renderer",
+       "LibId": "6557955"
+      }
+     ],
+     "ShareSets": [
+      {
+       "Id": "3546444380",
+       "Name": "Big_Garage1",
+       "ObjectPath": "\\Effects\\Factory Effects\\Matrix Reverb\\Big_Garage1",
+       "GUID": "{172402A8-22F4-40FC-BE1D-5269594CB633}",
+       "LibName": "Wwise Matrix Reverb",
+       "LibId": "7536643"
+      }
+     ],
      "AudioDevices": [
       {
        "Id": "2317455096",
@@ -36,14 +56,79 @@
     },
     "Busses": [
      {
+      "Id": "1034652824",
+      "Name": "Ambisonic",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Ambisonic",
+      "GUID": "{9CCE6795-FADF-4F83-AC93-920715786168}",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "182040501"
+        }
+       ]
+      }
+     },
+     {
       "Id": "3803692087",
       "Name": "Master Audio Bus",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
      }
+    ],
+    "AuxBusses": [
+     {
+      "Id": "348963605",
+      "Name": "reverb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Ambisonic\\reverb",
+      "GUID": "{C4EEB9FD-450A-4EE0-B519-89DB2A340698}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3546444380"
+        }
+       ]
+      }
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "2012657067",
+      "Name": "New_State_Group",
+      "ObjectPath": "\\States\\Default Work Unit\\New_State_Group",
+      "GUID": "{6B046C42-097D-47FC-A7BA-FDC9D6EF10F5}",
+      "States": [
+       {
+        "Id": "126611711",
+        "Name": "pianos",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\pianos",
+        "GUID": "{5F9D07C5-430C-4A0C-A8EF-28D26867966A}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\None",
+        "GUID": "{E53F4B9D-49D7-45E1-8290-1137DA60CF9A}"
+       },
+       {
+        "Id": "1093553330",
+        "Name": "violines",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\violines",
+        "GUID": "{160B2517-9EA3-433C-A17C-EEACAB6AC4AE}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "2250165792",
+      "Name": "New_Switch_Group",
+      "ObjectPath": "\\Switches\\Default Work Unit\\New_Switch_Group",
+      "GUID": "{F257AAEE-0676-47B5-B7FB-234A04D577CC}",
+      "Switches": []
+     }
     ]
    }
   ],
-  "FileHash": "{2E8D4E21-1539-EB21-5FE7-B0227D051113}"
+  "FileHash": "{5A574CC0-FF14-130D-A0F4-7587A1652B67}"
  }
 }

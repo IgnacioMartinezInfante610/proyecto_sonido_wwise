@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{06DEFB59-3944-434A-B52E-966C7D588FEE}",
     "Language": "SFX",
-    "Hash": "{0DEDC8E9-645D-9251-B32A-CE9D348E0C95}",
+    "Hash": "{437C5532-D737-6CDA-0699-19A181A47480}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\MainSoundbank",
     "ShortName": "MainSoundbank",
     "Path": "MainSoundbank.bnk",
@@ -40,12 +40,36 @@
       "CachePath": "79/{790453E6-336D-87F0-7F4B-3A7CAC2770FE}.wem"
      },
      {
+      "Id": "568693084",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "violin-music-64019.wav",
+      "CachePath": "16/{16A73A3A-D2E0-7D6A-B339-CF19660F8502}.wem"
+     },
+     {
       "Id": "770612655",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "sonorous-bong-37720.wav",
       "CachePath": "52/{52DAE854-7641-327B-7F56-8765C58620F4}.wem"
+     },
+     {
+      "Id": "834034653",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "noncopyright-music-pianos-295174.wav",
+      "CachePath": "3E/{3E16384D-DD05-4AC2-66E2-5B86C0727800}.wem"
+     },
+     {
+      "Id": "840747709",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "transition-ghost-brvhrtz-226542.wav",
+      "CachePath": "24/{24A4A7EB-F8F1-44C6-C68B-F560B52C84A3}.wem"
      },
      {
       "Id": "946380356",
@@ -100,6 +124,46 @@
       ]
      },
      {
+      "Id": "2932040671",
+      "Name": "Play_Music",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_Music",
+      "GUID": "{C748EE05-F19D-4C5A-B39D-2300D3196F99}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "840747709"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2012657067",
+         "Id": "126611711",
+         "GUID": "{5F9D07C5-430C-4A0C-A8EF-28D26867966A}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "834034653"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "2012657067",
+         "Id": "1093553330",
+         "GUID": "{160B2517-9EA3-433C-A17C-EEACAB6AC4AE}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "568693084"
+         }
+        ]
+       }
+      ]
+     },
+     {
       "Id": "2892716830",
       "Name": "Play_Out",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_Out",
@@ -128,9 +192,37 @@
        }
       ]
      }
+    ],
+    "StateGroups": [
+     {
+      "Id": "2012657067",
+      "Name": "New_State_Group",
+      "ObjectPath": "\\States\\Default Work Unit\\New_State_Group",
+      "GUID": "{6B046C42-097D-47FC-A7BA-FDC9D6EF10F5}",
+      "States": [
+       {
+        "Id": "126611711",
+        "Name": "pianos",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\pianos",
+        "GUID": "{5F9D07C5-430C-4A0C-A8EF-28D26867966A}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\None",
+        "GUID": "{E53F4B9D-49D7-45E1-8290-1137DA60CF9A}"
+       },
+       {
+        "Id": "1093553330",
+        "Name": "violines",
+        "ObjectPath": "\\States\\Default Work Unit\\New_State_Group\\violines",
+        "GUID": "{160B2517-9EA3-433C-A17C-EEACAB6AC4AE}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{DFAD0AA0-C6D7-00DA-5EE8-176C215C7C4C}"
+  "FileHash": "{981E8B80-5CC0-14ED-A8F2-650B78B6CD5E}"
  }
 }
